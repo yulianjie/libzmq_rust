@@ -1,0 +1,45 @@
+[package]
+name = "zmq-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "ZeroMQ core library - business logic (no unsafe allowed)"
+
+[dependencies]
+zmq-msg = { workspace = true }
+zmq-sys = { workspace = true }
+zmq-pipe = { workspace = true }
+thiserror = { workspace = true }
+crossbeam-channel = { workspace = true }
+crossbeam-utils = { workspace = true }
+bytes = { workspace = true }
+mio = { workspace = true }
+socket2 = { workspace = true }
+slab = { workspace = true }
+smallvec = { workspace = true }
+arrayvec = { workspace = true }
+tracing = { workspace = true }
+subtle = { workspace = true }
+zeroize = { workspace = true }
+rand = { workspace = true }
+rand_core = { workspace = true }
+
+[features]
+default = ["curve"]
+curve = ["dep:crypto_box", "dep:crypto_secretbox", "dep:curve25519-dalek"]
+draft = []
+ws = []
+wss = ["ws"]
+
+[dependencies.crypto_box]
+workspace = true
+optional = true
+
+[dependencies.crypto_secretbox]
+workspace = true
+optional = true
+
+[dependencies.curve25519-dalek]
+workspace = true
+optional = true

@@ -1,0 +1,16 @@
+[package]
+name = "zmq-capi"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "ZeroMQ C ABI compatibility layer"
+
+[lib]
+name = "zmq_rust"
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+zmq-core = { workspace = true }
+zmq-msg = { workspace = true }
+zmq-sys = { workspace = true }

@@ -1,0 +1,11 @@
+[package]
+name = "zmq-msg"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "ZeroMQ message type with VSM inline optimization"
+
+[dependencies]
+bytes = { workspace = true }
+smallvec = { workspace = true }

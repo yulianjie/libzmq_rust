@@ -1,0 +1,13 @@
+[package]
+name = "zmq-pipe"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "ZeroMQ lock-free SPSC pipe (ypipe/yqueue faithful port)"
+
+[dependencies]
+crossbeam-utils = { workspace = true }
+
+[dev-dependencies]
+crossbeam-channel = { workspace = true }

@@ -1,0 +1,16 @@
+[package]
+name = "libzmq_rust"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "ZeroMQ Rust implementation - diagnostic/echo/proxy demo binary"
+
+[[bin]]
+name = "libzmq_rust"
+path = "src/main.rs"
+
+[dependencies]
+zmq-core = { workspace = true }
+zmq-msg = { workspace = true }
+zmq-capi = { workspace = true }
